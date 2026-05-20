@@ -1,0 +1,6 @@
+[2026-05-19T07:58:30.642Z] Starting dev server with command: pnpm run dev
+[2026-05-19T07:58:32.626Z] > sly-gym@1.0.0 dev /home/ubuntu/sly-gym
+[2026-05-19T07:58:32.626Z] > vite --host
+[2026-05-19T07:58:33.156Z] VITE v7.1.9  ready in 485 ms
+[2026-05-19T07:58:33.156Z] ➜  Local:   http://localhost:3000/
+[2026-05-19T07:58:33.156Z] ➜  Network: http://169.254.0.21:3000/
